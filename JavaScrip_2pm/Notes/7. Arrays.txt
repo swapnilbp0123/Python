@@ -1,0 +1,44 @@
+Arrays: Array is a collection of items. Array are represented by square brackets and each element in the array will have an address called "index'.indexes starts from zero
+
+let a=["raj",1,true];
+let arr =[5,4,9,0,-3];
+console.log(arr[1]); //4
+console.log(arr.l)
+
+
+Array Methods:
+  There are numerous array method such as 
+  i. push (value): 
+
+
+
+  ii. pop()
+
+
+  iii. unshift(values): It is used to add elements  at the strting of the Array
+            ArrayName.unshift (values)
+
+  iv. shft(): it is used to remove 
+
+  v.splice(starting_index)
+    i. delete "shyam", and "shekhar"
+    names.splice(1,2)
+
+Task: let friends=["sheldon","monica","joly","rchel","rachel","ross","rachel"];
+1.remove sheldon and add "chandler" // splice(0,1")
+2. remove penny
+3. insert 
+6. indexOf(element):it is used to return the index of element's first occurence in given array
+let arr=[5,4,3,8,4,7];
+console.log(arr.indexOf(4)) //1
+7. reverse:
+8.join:it is the opposite of split in string Methods
+    ["raja","prasad"].join(" "); // raja prasad 
+
+    Task: reverse the given sentencse
+    "Easy so is javascript"
+9. forEach (callback(ele,ind)):
+    forEach will take a callback function and pass that cllback function for each nd element of the array
+
+
+

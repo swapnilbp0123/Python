@@ -1,0 +1,65 @@
+Lops: loops are used to interate certain statement again a d again until the condition is false
+    Basically loops repeats certain statement
+Every loops contain initialializtion, condition and updation
+
+There are two kinds of loops such as 
+1. Entry control loops
+2. Exit control loops
+
+i. Entry control loops : This loops are used to check the condition at list starting of the loops and only if the condition is true, it allows inside the loops
+    Eg: while, for 
+
+ii. Exit control loops: These are used to check the condition at the ending of the loop and only is the condition is true, it will re iterate 
+  Eg: do while 
+
+    for Eg: There is an unlimited buffet
+    statement : get the food
+
+while : while is an entry control loop which is used to iterate sttements sign initialization , condition and updation in three different places 
+syntax:
+initialializtion;
+while(condition)
+{
+    //statements 
+    updation
+
+}
+
+do while :do while n exit which loop whic is used to chweck the widition at the ending of 1oop 
+
+syntax: initialization;
+do{
+    //statement 
+    updation;
+}while (condition);
+eg: let i=1;
+do{
+    console.log(i);
+    i++;
+}while(i<10);
+
+
+For loop:
+    For loop is a entry control loop which is used to iterate certain statements using while, do while and for in the same line 
+    syntax: for (initialializtion; condition; updation) 
+    {
+        //statements;
+    }
+
+// write a js code to print number 1 to 20 in reverse for(let i=20; i>=1; i--)
+    {
+        console.log(i);
+    }
+
+// write a js code to print odd numbers from 1 to 20 using for loop 
+
+// write js code to print following pattern 
+1
+1 2
+1 2 3
+1 2 3 4 
+
+// for..in
+for( )
+for..of and for..in are predefined method/loops which are used to iterate the array vlue or address from starting to ending.
+

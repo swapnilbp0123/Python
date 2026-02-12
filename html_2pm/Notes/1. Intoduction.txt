@@ -1,0 +1,26 @@
+->Download VScode, check agree for all checkboxes and click on install VScode. Now First select a folder or make a new folder(We should always make new or select exixteing folder while using VScode for HTML). Go to settings enable auto save feature, uncheck the Compact Folder checkbox.
+
+->Install Extensions:
+    ->Live Server by Ritwik Dey
+    ->Prettier by Prettier.io
+    ->Material Icon Theme
+
+->Web Technologies: These techonlogy are related to web pages or webiste development. It all started with www(World Wide Web) at CERN by Tim Berners Lee. Later he implemented first borwser friendly markup language GML(Generalized Markup Language) but later updated as "HTMl"(Hypertext Markup Language). It is the standard language that works in all borwsers. The Current version of HTML is HTML5.
+
+->HTML can contain comments which stands with <!-- and ends with -->. These comments are for better understanding code and will not be executed.
+
+->HTML contains tags which are used to contain content. Where HTML code will be between HTML open and colse tags.
+    <tagname> ----> Open tag
+    </tagname> ---> close tag
+
+->Every tag contains some properties called atributs and these attributs contain vlaues.
+    eg.
+        <h1 title="heading">Some text</h1>
+        
+->HTML is used for the Structure of webpage or websites.
+
+->HTML elements contain two children, head and body, head is used for Meta data such as title and body is used for the actual content of webpage or website.
+
+->To get basic template(boilerplate) code in html we use !+Enter in VScode. This shortcuts in VScode are called "Emmits".
+
+->Left side gaps in code is called indentations. A better program always have good Indentation and comments to understand code easily.

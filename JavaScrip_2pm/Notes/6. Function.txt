@@ -1,0 +1,70 @@
+Function:Insted of writing complete program is single code,we divided the code into small logical parts called functions
+Advantages of functions:
+i. code reusability
+ii. code readbility
+iii. Easy to understnd and debug
+Functions and method are different, method belong to object of class like string contains toUpperCase()
+
+// simple functions
+function functionName();
+
+Every function contain function declartion definition, function definition, function call
+
+function can tke parameters. In case parameters re not passed, it will take values undefined or default values
+
+// write a js function add that accept two values and prints their sum
+function add (a=3,b=10)
+{
+    console.log(a+b);
+    
+
+}
+add(4,5);
+add(4);
+add();
+
+add(5);
+add();
+add(5,3);
+add(1,2,5);
+add(11,33)
+add(99+99)
+
+
+function can also return the values to the place where it  gets called. function sub (a,b)
+// write a function that returns substrction of two numbers
+function sub (a,b)
+{
+    return a-b;
+}
+let res=sub(5,4);
+console.log(res);
+
+function can be also be represent in three ways like normal function:
+    function functionName(parameters){
+        // function body
+    }
+
+function expression:
+ let variableName =function (parameters){
+    //function body
+ }
+
+function expressions assigns a name to the anomous function Arrow Functions:
+    let vriableName =()
+
+Callback function: callback function is a function which is paragraph  parameter to another function
+function greet(name)
+{
+    console.log(`hello (name)`)
+}  
+
+function greeting Card(fun){
+    fun("Swpnil")
+}
+greetingCard(greet);
+
+// IIFE
+IIFE stand for Immediate Invoke 
+
+closure: Closure is a memory of inner function which remembers outer function  values even after outer ffunction execution ended.

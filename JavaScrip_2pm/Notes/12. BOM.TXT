@@ -1,0 +1,39 @@
+Browser Object Model: It allows Javascript to interact with the browser not only the web page
+The browser object is "window"
+Basic Browser use : we can open a webpage or close it using
+  let variable= window.open(url)
+   window.close() or  variable.close();
+Location Details : we can get location (current web page) details using
+   window.location.href --- current webpage link
+   window.location.Search --- current webpage search details
+   window.location.reload() --- it will reload the current webpage
+   window.location.replace(currentURL, newURL)-- replaces current url
+
+history : Browser object cannot access history pages but it can access 
+   length -- number of pages
+   back()  -- previous page
+   forward() -- next page
+   go(-2) -- goes back 2 pages
+
+All methods such as setTimeOut,setInterval,clearTimeout,clearInterval,prompt,confirm,alert ,fetch and objects like console,document are provided by window object only
+
+
+LocalStorage and sessionStorage : Browser can store the data using LocalStorage or sessionStorage. LocalStorage is permanant and sessionStorage is temporary(stays only until the browser stays)
+LocalStorage.setItem(itemName,value)
+it stores always value as string/single value
+LocalStorage.removeItem(itemName)
+LocalStorage.clear();
+LocalStorage.getItem(itemName)
+
+same methods follows for session storage also
+
+
+
+
+
+
+
+
+
+
+

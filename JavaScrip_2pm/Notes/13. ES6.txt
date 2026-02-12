@@ -1,0 +1,73 @@
+ES6 Feature: 
+let, const template literals arrow functions default parameters destructuring 
+
+ES stand for EcmaScript : it is the standard version that jvascript follows. In 2015, they released version ES2015 also called Es6 . Latest version is value but const cannot
+let a=20;
+ const b=20;
+
+ 2.
+
+ 3. Arrow functions:
+
+ 4. default parameterrss : In a cse parameters are not passed, function assumes them as undefined.Instead we can use default parameters
+
+ function greet(n="john")
+ {
+    console.log("Hello "+n)
+ }
+  greet();
+
+5. destrusturing(array/ objects):We can desteucture any object/array so  that we cn use its value individually
+// Array destructure
+    let arr=[5,4,6,9]
+    let [a,b,c,d]=arr;
+    // object destructuring 
+    let obj={
+        name:"swap",
+        age:25
+
+    }
+
+6. spread opertor and rest parameterrs:
+    rest parameters: it is used to represent rest of the parameters:
+
+// example 2:
+let [a,....b]=[5,1,2,3];
+ spread operator : It is used 
+
+ the difference between rest nd spread are 
+ 1. rest must be last in parameters list but spread can be anywhere 
+ 2. rest receive the data and packs it in array. spread actually remove the array element from array and gives them
+ Both uses three dots (...)
+ 
+ 7. module : Before ES6 , 
+
+ In ES6 module system, we use keywords import nd export to send/ 
+
+8. OOP: javascript allows classes from ES6(ES2015) version which  akes js follows OOP  ( object oriented programming)
+
+
+object----Any physical entry --no existence
+rg:FRUITS
+
+Syntax: 
+
+eg: class Car{
+    cmodel, speed price;
+    constructor(a,b,c){
+        this.cmodel=a;this.speed=b;this.price=c;
+
+    }
+    drive(){
+
+    }
+}
+let obj1=new Car("Tata Punch",20kmph,6)
+let obj2=new Car("carry",15kmph,20)
+
+class in Js can have inheritnce(aquiring properties from prent class).it can be achieved using "extends" keywords
+
+class ElectricCar(p,q,r,s){
+    batterycapacity;
+    constructor
+}

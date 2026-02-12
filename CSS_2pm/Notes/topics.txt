@@ -1,0 +1,15 @@
+CSS
+-------
+   Introduction
+   1. basic selectors
+   2. colors, units, fonts
+   3. background(color,image,gradient),text
+   4. Box Model(border,border radius, padding,margin)
+   5. float, display
+   6. position
+   7. flex
+   8.grid
+   9. transitions
+   10. Animationnimations
+   advanced CSS,3D
+   responsivenes

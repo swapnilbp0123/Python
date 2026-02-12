@@ -1,0 +1,129 @@
+
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plain HTML Form</title>
+</head>
+<body>
+  <h1>Form Filling (Student  Only)</h1>
+  <p>This page proper information   or clear show.</p>
+
+  <form action="#" method="post">
+
+        <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="firstName">First Name *</label><br />
+      <input type=" tex"placeholder="first name"> <br></br>
+
+      <label for="MiddleName"> Middle Name </label> </br>
+      <input type=" tex"placeholder="middle name"> <br></br>
+
+      <label for="lastName">Last Name *</label><br />
+      <input type=" tex"placeholder="last name"><br /><br />
+
+      <label for="email">Email *</label><br />
+      <input type=" tex"placeholder="@gmil.com"><br /><br />
+
+      <label for="phone">Phone *</label><br />
+      <input type=" tex"placeholder="+91"><br /><br />
+
+      <label for="dob">Date of Birth</label><br />
+      <input id="dob" name="dob" type="date" /><br /><br />
+
+      <label for="time">Timing </label><br>
+      <input id="time" name="time" type="Time"/><br></b>
+
+      <label for="country">Country *</label><br />
+      <select id="country" name="country" required>
+        <option value="" disabled selected>Select your country</option>
+        <option>India</option>
+        <option>Russ</option>
+        <option>Japan</option>
+        <option>Ejrail</option>
+        <option>Brajil</option>
+        <option>United States</option>
+        <option>United Kingdom</option>
+        <option>Canada</option>
+        <option>Australia</option>
+        <option>Germany</option>
+        <option>France</option>
+        <option>Other</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Address</legend>
+
+      <label for="address">Address</label><br />
+      <input type=" tex"placeholder="permant address"><br /><br />
+
+      <label for="city">City</label><br />
+      <input id="city" name="city" type="text" /><br /><br />
+
+      <label for="state">State *</label><br />
+      <input id="state" name="state" type="text" /><br /><br />
+
+      <label for="zip">ZIP / PIN</label><br />
+      <input id="zip" name="zip" type="text" pattern="^\d{4,10}$" />
+    </fieldset>
+
+   
+    <fieldset>
+      <legend>Preferences</legend>
+
+      <p>Gender *</p>
+      <label><input type="radio" name="gender" value="Female" /> Female</label>
+      <label><input type="radio" name="gender" value="Male" /> Male</label>
+      <label><input type="radio" name="gender" value="Other" /> Other</label>
+
+      <p>Interests</p>
+      <label><input type="checkbox" name="interests" value="Technology" /> Technology</label>
+      <label><input type="checkbox" name="interests" value="Design" /> Design</label>
+      <label><input type="checkbox" name="interests" value="Music" /> Music</label>
+      <label><input type="checkbox" name="interests" value="Sports" /> Sports</label>
+      <label> <input type="checkbox" name="interests" value="Event"/>Event </label>
+    </fieldset>
+
+    
+    <fieldset>
+      <legend>About You</legend>
+      <label for="about">About You</label><br />
+      
+      <textarea id="about" name="about" rows="5" cols="40"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Account Security</legend>
+
+      <label for="password">Password *</label><br />
+      <input id="password" name="password" type="password" minlength="8" required /><br /><br />
+
+      <label for="confirm">Confirm Password *</label><br />
+      <input id="confirm" name="confirm" type="password" required />
+    </fieldset>
+
+    
+    <fieldset>
+      <legend>Attachments</legend>
+      <label for="resume">Upload Resume (PDF) *</label><br />
+      <input id="resume" name="resume" type="file" accept="application/pdf" />
+    </fieldset>
+
+    <p>
+      <label>
+        <input id="terms" name="terms" type="checkbox" required />
+        I agree to the Terms &amp; Conditions *
+      </label>
+    </p>
+
+    
+    <p>
+      <button type="reset">Reset</button>
+      <button type="submit">Submit</button>
+    </p>
+  </form>
+</body>
+</html>

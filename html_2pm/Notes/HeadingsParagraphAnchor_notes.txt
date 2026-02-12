@@ -1,0 +1,16 @@
+Headings:   Headings are used to represent important and strong text in html pages. There are six headings available in HTML.
+            h1,h2,h3,h4,h5,h6
+            Each one differs in size and importance.They decline from h1 to h6. h1 is the largest and most importatnt and h6 is the smallest and least important.
+                eg: <h1> Some Text </h1>
+            All headings are bold.
+
+Paragraph:  The normal text in web pages is write in p tags (paragraph)
+                eg: <p> Some Paragraph </P>
+            For a dummy paragraph we use 'Lorem' emmet.
+
+Anchor Tags: Anchor tag is used to connect or nevigate from one web page to another webpage. it uses 'a' tag.
+                eg: <a> href=""> Some Text </a>
+            The path of the destination is mentioned in 'href' attribute.
+                 href = Hyper Reference 
+            To make the link href open in new tab attribute target should be '_blank'.
+ 

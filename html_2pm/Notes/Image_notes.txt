@@ -1,0 +1,17 @@
+Images: Images can be inserted into website using 'img' tag. It will take attributes such as,
+                src - used for source path.
+                alt - used as an alternative text, that works when source is not loaded.
+        Img is a self closing tag. A self closing tag will not have specific closing tag. These tags are also called unpaired tags.
+
+        HTML is not case sensitive
+
+        There are different types of images supported by HTML Browsers such as:
+            PG/JPEG -- Normal Images
+            PNG -- Transparent Background Images
+            GIF -- Animated Images 
+            SVG -- Scalabe Vector Graphics
+            webp -- High Quality Images
+
+        Modern HTML supports responsive images such as one image for desktop and another image for mobile phone etc., its possible using 'picture' tag.
+
+        For picture tag we take the source using 'source' tag with 'srcset' (source set) attribute and 'media' attribute to specify the device width. Always size should be in 'decreasing' order and always default image should be at the end.

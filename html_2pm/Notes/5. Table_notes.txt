@@ -1,0 +1,49 @@
+Tables: Tables in HTML are used to represent the data in rows and columns. The horizontal one are call rows and vertical one are called columns.
+    The whole table is represented between 'Table' element.
+    Each row uses 'tr' tag.(Table Row)
+    Each column uses 'td' or 'th' tag.(Table Data)(Table Heading)
+    eg:                                                     
+        <table>  
+            <caption> My Table </caption>                           Output:
+            <thead>                                               
+                <tr>                                                sno   subject   marks
+                    <th> Sno. </th>                                   1   English     72
+                    <th> Subject </th>                                2   Marathi     89
+                    <th> Marks </th>                                  3   Math        84
+                </tr>                                               Total marks	      245
+            </thead>
+            <tbody>
+                <tr>
+                    <td> 1 </td>
+                    <td> English </td>
+                    <td> 72 </td>
+                <tr>
+                <tr>
+                    <td> 2 </td>
+                    <td> Marathi </td>
+                    <td> 89 </td>
+                <tr>
+                <tr>
+                    <td> 3 </td>
+                    <td> Math </td>
+                    <td> 84 </td>
+                <tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2"> Total marks </td>
+                    <td> 245 </td>
+                <tr>
+            </tfoot>
+        </table>
+
+    For Border: <table border="1/2/3/4">(1/2/3/4 according to border size but not recommended to use.)
+
+To combine rows or clumns, we use rowspan or colspan, to the first element.
+you can mention captin to tables using caption tag.
+We can also provide general element to make search engines understand the code easily such as thead,tbady, tfoot.
+Caption is the name of our table.(Not Mandatory)
+
+
+
+

@@ -1,0 +1,55 @@
+Lists: Lists in HTML are used to listout certain items. Lists are baasically three types in HTML.
+    i. Ordered Lists
+    ii. Unordered Lists
+    iii. Defination Lists
+    iv. Nested Lists
+
+i. Ordered Lists: In this lists, items order is importatnt and is represented by numbers or alphabets. It uses 'ol' tag and each list item is represented by 'li' tag.
+   
+    eg:                                             output:                
+        <ol>                                                1. HTML
+            <li>HTML</li>                                   2. CSS
+            <li>CSS</li>                                    3. Bootstrap
+            <li>Bootstrap</li>                              4. Javascript
+            <li>Javascript</li>                              
+        </ol>
+
+ii. Unordered Lists: These lists are used to print the items that doesn't required order.
+    eg: Product List, Feature List
+    It uses 'ul' tag with 'li' as element.
+
+    eg:                                             output:
+        <ul>                                                * git & github
+            <li>git & github</li>                           * VSCode
+            <li>VSCode</li>                                 * Netlify
+            <li>Netlify</li>
+        </ul>
+
+*. Nested Lists: Nested lists are the lists inside the onother list.
+
+    eg:                                             output:
+        <ul>                                                * 1. aaa
+            <ol>                                              2. bbb
+                <li> aaa </li>
+                <li> bbb </li>
+            </ol>
+        </ul>
+
+iii. Definantion Lists: These lists are used when Definations were included. It contains 'dl' tag. It contains'dt'(Defination term) and 'dd'(Definantion data).
+
+    eg:                                             output:
+        <dl>                                                HTML
+            <dt>HTML</dt>                                       Hypertext Markup Lang
+            <dd>Hypertext Markup Lang</dd>                  CSS
+            <dt>CSS</dt>                                        Cascading Style sheet
+            <dd>Cascading Style sheet</dd>
+        </dl>
+
+
+Block vs Inline : HTML elements are two types i.e. block and inline elements.
+    Block elements will not allow any element beside them, always displays independently
+        There are some container elements which are used to combine multiple elements as single element.
+        eg: block. block elements never allownext elementto beside them and inline.
+
+
+Task: www.firstproject -- create same site.  

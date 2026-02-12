@@ -1,0 +1,58 @@
+h1{
+  color:rgb(67, 25, 221);
+  height:50px;
+  width: 450px;
+  background-color:rgb(206, 19, 175);
+  border-radius: 10px;
+  border: 4px solid rgb(38, 207, 22);
+  margin:50px;
+}
+
+body{
+  background-image: url("/God Buddha.jpg");
+  background-color: rgb(34, 18, 179);
+  background-position: center;
+  height: 1vh;
+  background-size:contain;
+  background-attachment:fixed;
+  background-repeat: no-repeat ;
+  border: 6px rgb(194, 201, 191);border-image-slice: inherit;
+}
+
+h3{
+  color:rgb(12, 16, 218)
+   height:95px;
+width: 490px;
+border: 3px solid rgb(15, 236, 133);
+  border-radius:3cap;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  background-color:yellow;
+  margin:30px;
+}
+
+h2{
+  border: 3px solid rgb(223, 12, 58);
+  border-radius:90cap;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  height:25px;
+width: 1300px;
+border-radius: 4px;
+background-color:rgb(50, 151, 10);
+}
+
+p{
+  color: blanchedalmond;
+  margin: 10px;
+  
+}
+div{
+  border: 3px solid white;
+  border-radius:30px 30px;
+  width:max-content;
+  color:rgb(16, 221, 68);
+  background-color: white;
+padding:20px 10px 20px 30px ;
+margin: 30px;
+}
